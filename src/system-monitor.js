@@ -24,11 +24,11 @@ export function iniciarMonitor() {
     return;
   }
 
-  console.log(chalk.green('\nIniciando monitoreo continuo cada 3 segundos...'));
+  console.log(chalk.green('\nIniciando monitoreo del PC continuo cada 3 segundos...'));
   
   temporizador = setInterval(() => {
     console.clear();
-    console.log(chalk.blue.bold('=== MONITOR DEL SISTEMA EN TIEMPO REAL ==='));
+    console.log(chalk.blue.bold('MONITOR DEL SISTEMA EN TIEMPO REAL'));
     console.table(obtenerDatosSO());
     console.log(chalk.gray('Escribe "detener" o "salir" para volver o finalizar.'));
   }, 3000);

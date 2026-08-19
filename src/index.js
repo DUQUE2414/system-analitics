@@ -1,3 +1,3 @@
-import { iniciarCLI } from './cli.js';
+import { iniciarPrograma } from './cli.js';
 
-iniciarCLI();
+iniciarPrograma();
