@@ -15,8 +15,8 @@ export function obtenerDatosSO() {
     Plataforma: os.platform(),
     Arquitectura: os.arch(),
     NúcleosCPU: os.cpus().length,
-    MemoriaTotal: `${memTotalGB} GB`,
-    MemoriaDisponible: `${memLibreGB} GB (${porcentajeLibre}% libre)`,
+    MemoriaRamTotal: `${memTotalGB} GB`,
+    MemoriaRamDisponible: `${memLibreGB} GB (${porcentajeLibre}% libre)`,
     HorasEncendido: `${(os.uptime() / 3600).toFixed(2)} horas`
   };
 }
